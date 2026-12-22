@@ -1,0 +1,107 @@
+/* Whole page background */
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background-color: black /* Red Velvet */
+}
+
+/* Header */
+header {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+/* Brainy Bunch on left */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+/* Navigation on right */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: #FFD700; /* Gold */
+}
+
+/* Main background container */
+.bg-container {
+    min-height: calc(100vh - 70px);
+    background-color: black; /* Red Velvet */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+/* Image styling */
+.bg-container img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Paragraph styling */
+.bg-container p {
+    width: 450px;
+    max-width: 100%;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+    color: white;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .bg-container {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .bg-container img {
+        width: 100%;
+    }
+
+    .bg-container p {
+        width: 100%;
+        font-size: 18px;
+    }
+}
